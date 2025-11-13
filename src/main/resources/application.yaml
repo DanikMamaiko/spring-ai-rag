@@ -1,0 +1,32 @@
+spring:
+  application:
+    name: spring-ai-rag-tutorial
+  ai:
+    ollama:
+      base-url: http://localhost:11434
+      init:
+        pull-model-strategy: when_missing
+        timeout: 5m
+      chat:
+        options:
+          model: mistral
+#          model: phi3.5:3.8b
+#      embedding:
+#        options:
+#          model: nomic-embed-text
+    vectorstore:
+      pgvector:
+        initialize-schema: true
+#        index-type: HNSW
+  datasource:
+    url: jdbc:postgresql://localhost:5432/vectordb
+    username: testuser
+    password: testpwd
+
+logging:
+  level:
+    org:
+      springframework:
+        ai:
+          vectorstore: DEBUG
+
