@@ -15,7 +15,7 @@ import org.springframework.beans.factory.annotation.Value;
 public class DocumentIngestionService implements CommandLineRunner {
 
     // Загрузка PDF-файла из ресурсов приложения
-    @Value("classpath:/pdf/spring-boot-reference.pdf")
+    @Value("classpath:/pdf/trumpminsk.pdf")
     private Resource resource;
 
     private static final Logger log = LoggerFactory.getLogger(DocumentIngestionService.class);
